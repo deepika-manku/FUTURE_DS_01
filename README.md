@@ -1,6 +1,8 @@
-# FUTURE_DS_01 – Business Sales Performance Analytics
+# Business Sales Performance Analytics Dashboard
 
-This project was completed as part of the **Data Science & Analytics Internship** at **Future Interns** under Task 1 – Business Sales Performance Analytics.
+## Project Overview
+
+This project focuses on analyzing business sales performance using Power BI to uncover revenue trends, product performance, profitability patterns, and regional sales insights.
 
 ## Project Overview
 
@@ -26,7 +28,7 @@ Analyze business sales data to identify:
 ## Tools Used
 
 - **Microsoft Power BI** – Dashboard design, KPI tracking, and interactive visualizations
-- **Microsoft Excel / CSV** – Data review and source dataset handling
+- **Microsoft CSV** – Data review and source dataset handling
 
 ---
 
@@ -106,7 +108,7 @@ Based on the analysis, the following recommendations are suggested:
 
 ## Files Included
 
-- `FUTURE_DS_01.pbix` → Power BI Dashboard File
+- `Superstoredashboard.pbix` → Power BI Dashboard File
 - `dashboard_screenshot.jpeg` → Dashboard Preview
 - `README.md` → Project Documentation
 - `Sample - Superstore.csv` → Source Dataset
